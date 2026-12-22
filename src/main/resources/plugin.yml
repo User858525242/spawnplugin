@@ -1,0 +1,21 @@
+name: SimpleSpawn
+version: 1.1.1
+main: de.example.simplespawn.SimpleSpawn
+api-version: '26.3'
+author: YourName
+description: A simple spawn plugin for Paper.
+
+commands:
+  spawn:
+    description: Teleport to the server spawn.
+    usage: /spawn
+  setspawn:
+    description: Set the server spawn location.
+    usage: /setspawn
+    aliases:
+      - setspawan
+
+permissions:
+  spawn.set:
+    description: Allows setting the server spawn.
+    default: op
